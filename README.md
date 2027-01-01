@@ -25,7 +25,7 @@ I build measurable AI systems, backend infrastructure, and local-first software�
 
 ---
 
-### 🐺 [ZelWolf Lab](https://zelwolf.com)
+### [ZelWolf Lab](https://zelwolf.com)
 *A solo-built suite of privacy-first, client-side web tools — zero accounts, zero ads, and zero file uploads.*
 
 - **ShapeShifter:** 100% in-browser file utility for merging, splitting, and watermarking PDFs, image conversion/compression, Word-to-PDF export, and CSV ↔ JSON transforms.
