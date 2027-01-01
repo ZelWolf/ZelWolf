@@ -1,61 +1,67 @@
-# Hi, I'm Ananay (ZelWolf) 👋
+# Ananay Chaudhry (`@ZelWolf`)
 
-**AI/ML Engineer focused on LLM security, RAG systems, and production-ready ML.**
+**AI/ML & Backend Engineer — LLM security, RAG systems, and production-grade Python services.**
 
-```bash
-Online alias: ZelWolf
-Zeal in pursuit, a wolf by nature.
-```
+[![Website](https://img.shields.io/badge/zelwolf.com-111827?style=flat-square&logo=vercel&logoColor=white)](https://zelwolf.com)
+[![X](https://img.shields.io/badge/@ZelWolfBravo-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ZelWolfBravo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ananaychaudhry)
+[![GitHub](https://img.shields.io/badge/GitHub-@ZelWolf-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ZelWolf)
 
-I build AI systems that are secure, measurable, and practical in production — combining clear architecture, reproducible evaluation, and honest performance analysis.
-
-### Current focus
-- LLM security and prompt-risk mitigation
-- Retrieval-augmented generation systems
-- Applied transformer models and production ML pipelines
+I build measurable AI systems, backend infrastructure, and local-first software—prioritizing clear system boundaries, reproducible benchmarks, and production hygiene over thin wrappers.
 
 ---
 
-## Featured Project
+## Featured Engineering
 
-### [Sentinel AI Trust Gateway](https://github.com/ZelWolf/ai-trust-gateway)
-*A policy-aware security gateway that inspects, redacts, and blocks risky prompts before they reach an LLM.*
+### 🛡️ [Sentinel AI Trust Gateway](https://github.com/ZelWolf/ai-trust-gateway)
+*OpenAI-compatible LLM security reverse proxy that inspects, redacts, and blocks risky prompts and outputs before they cross system boundaries.*
 
-A dual-layer middleware between applications and LLM providers:
+- **Dual-Layer Inspection:** Deterministic Layer 1 (Microsoft Presidio PII + regex secret scanning on inbound prompts and outbound responses at **~18 ms** latency) paired with semantic Layer 2 (ChromaDB policy retrieval + LangGraph LLM-as-a-Judge workflow).
+- **Drop-In Proxy & Runtime Controls:** Exposes `/v1/chat/completions` with SSE streaming, `fast` mode, TTL/LRU caching, and live `/admin/policies/reload`.
+- **Production Hygiene & Observability:** Redacting JSON logs, `/health`, `/ready`, and `/metrics` endpoints, non-root Docker builds, Streamlit SOC dashboard, and **67 passing unit tests** in CI.
+- **Evaluated Performance:** **97.4% threat block rate** and **96.7% decision accuracy** across a 150-case adversarial benchmark.
 
-- **Layer 1 — deterministic:** PII detection with Microsoft Presidio and regex-based secret detection, with redaction or early blocking.
-- **Layer 2 — semantic:** intent classification, policy retrieval from a ChromaDB knowledge base, and a LangGraph workflow with an LLM-as-a-Judge.
-- **Observability:** Streamlit SOC dashboard with audit logs, P50/P95 latency, and “LLM calls avoided” metrics.
-
-**Stack:** Python · FastAPI · Pydantic · LangChain · LangGraph · ChromaDB · FastEmbed · Presidio · spaCy · Groq · Streamlit · SQLAlchemy · Docker
-
----
-
-## Secondary Project
-
-### [SentimentScope](https://github.com/ZelWolf/movie_sentiment_analysis)
-*A transformer model built from scratch in PyTorch for sentiment classification.*
-
-- Implemented attention, multi-head attention, feed-forward layers, and transformer blocks from first principles
-- Designed a GPT-inspired classification architecture with mean pooling and a linear prediction head
-
-**Stack:** Python · PyTorch · Hugging Face Transformers · Pandas
+`Python` · `FastAPI` · `LangGraph` · `ChromaDB` · `Presidio` · `spaCy` · `Pydantic` · `Docker` · `Streamlit`
 
 ---
 
-## What I work with
+### 🐺 [ZelWolf Lab](https://zelwolf.com)
+*A solo-built suite of privacy-first, client-side web tools — zero accounts, zero ads, and zero file uploads.*
 
-| Area | Tools |
-|------|-------|
-| Languages | Python, SQL, Bash |
-| LLM & RAG | LangChain, LangGraph, ChromaDB, FastEmbed, Groq API |
-| Deep Learning | PyTorch, Hugging Face Transformers |
-| Backend & Deployment | FastAPI, Pydantic, Uvicorn, Docker, SQLAlchemy |
-| Security & NLP | Microsoft Presidio, spaCy |
-| Data & Dashboards | Pandas, NumPy, Streamlit, Altair |
-| Cloud | Microsoft Azure |
+- **ShapeShifter:** 100% in-browser file utility for merging, splitting, and watermarking PDFs, image conversion/compression, Word-to-PDF export, and CSV ↔ JSON transforms.
+- **Developer Tools:** `Ctrl+K` browser toolkit featuring a precision-preserving JSON Formatter/Diff, JWT Decoder, Cron Explainer, Regex Tester, Base64, UUID Generator, and Scratchpad.
+- **ZelTrail:** Local-first task journal, Pomodoro focus timer, habit tracker, and full JSON backup/restore.
+- **Packbound:** Interactive browser forest adventure mini-game built with Phaser.
+
+`TypeScript` · `React` · `Next.js` · `Client-Side Processing` · `Phaser`
+
+---
+
+### 🧠 [SentimentScope](https://github.com/ZelWolf/movie_sentiment_analysis)
+*A 4-layer Transformer built from first principles in PyTorch for end-to-end sentiment classification.*
+
+- Implemented scaled dot-product attention, multi-head attention, feed-forward blocks, and a mean-pooling classification head from scratch—no high-level model wrappers.
+- Trained and evaluated on **50,000 IMDB reviews**, achieving **75.9% test accuracy**.
+
+`Python` · `PyTorch` · `Hugging Face Transformers` · `Pandas`
+
+---
+
+## Core Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, SQL (PostgreSQL), Bash |
+| **AI / LLM & RAG** | PyTorch, Hugging Face, LangChain, LangGraph, ChromaDB, FAISS, FastEmbed, scikit-learn, XGBoost |
+| **AI Security & NLP** | Microsoft Presidio, spaCy, Adversarial Evaluation, Guardrail Proxies |
+| **Backend & Frontend** | FastAPI, Pydantic, REST APIs, SQLAlchemy, Streamlit, React, Next.js |
+| **Infrastructure & Cloud** | Docker, GitHub Actions, Linux (Ubuntu), Apache Airflow, Microsoft Azure, AWS |
+
+---
 
 ## Connect
 
-- LinkedIn: [in/ananaychaudhry](https://www.linkedin.com/in/ananaychaudhry)
-- GitHub: [@ZelWolf](https://github.com/ZelWolf)
+- **Web & Tools:** [zelwolf.com](https://zelwolf.com)
+- **X:** [@ZelWolfBravo](https://x.com/ZelWolfBravo)
+- **LinkedIn:** [linkedin.com/in/ananaychaudhry](https://www.linkedin.com/in/ananaychaudhry)
+- **GitHub:** [@ZelWolf](https://github.com/ZelWolf)
