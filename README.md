@@ -1,4 +1,4 @@
-# Hi, I'm ZelWolf 👋
+# Hi, I'm Ananay (ZelWolf) 👋
 
 **AI/ML Engineer focused on LLM security, RAG systems, and production-ready ML.**
 
